@@ -2,6 +2,8 @@
 
 SHD 2.0 是 DeepSeek Harness（DSH）的直角炭黑主题。顶栏、侧栏和会话区共享背景，支持五套等高线、可选的轨道雷达和本地自定义壁纸。[主题详情与预览](docs/DETAIL.md)
 
+![DSH 主界面应用 SHD 2.0 主题](docs/main-interface.png)
+
 ## 安装与启用
 
 插件包名为 `@amvix/dsh-theme-shd`，已在 Windows 上用 DSH `0.2.2-rc.5` 验证。安装包已经编译，可直接交给 DSH 安装。
