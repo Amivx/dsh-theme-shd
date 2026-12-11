@@ -8,8 +8,8 @@ SHD 2.0 是 DeepSeek Harness（DSH）的直角炭黑主题。顶栏、侧栏和�
 
 插件包名为 `@amvix/dsh-theme-shd`，已在 Windows 上用 DSH `0.2.2-rc.5` 验证。安装包已经编译，可直接交给 DSH 安装。
 
-1. 将安装包保存到本机。[下载 v0.1.0 安装包](https://github.com/Amivx/dsh-theme-shd/releases/download/v0.1.0/amvix-dsh-theme-shd-0.1.0.tgz)
-2. 在要使用主题的 DSH 实例中打开 **插件 → 添加插件**，把安装包的绝对路径填入 **包名或地址**，例如 `C:\Downloads\amvix-dsh-theme-shd-0.1.0.tgz`，然后安装。
+1. 将安装包保存到本机。[下载 v0.1.1 安装包](https://github.com/Amivx/dsh-theme-shd/releases/download/v0.1.1/amvix-dsh-theme-shd-0.1.1.tgz)
+2. 在要使用主题的 DSH 实例中打开 **插件 → 添加插件**，把安装包的绝对路径填入 **包名或地址**，例如 `C:\Downloads\amvix-dsh-theme-shd-0.1.1.tgz`，然后安装。
 3. 确认插件已启用，再打开 **设置 → SHD 2.0 主题**，确认 **启用 SHD 2.0 主题** 已开启。更新已安装的版本后，彻底退出 DSH（含托盘）再重开，以加载新版。
 
 要临时切回宿主外观，可关闭主题设置中的总开关。
